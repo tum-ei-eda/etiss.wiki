@@ -1,29 +1,29 @@
 
-**Status for the gcc Just-In-Time Engine** (for commit [d1bebd34](https://github.com/tum-ei-eda/etiss/commit/d1bebd34))**:**
+**Status for the gcc Just-In-Time Engine** (for commit [40c0b920](https://github.com/tum-ei-eda/etiss/commit/40c0b920))**:**
 No significant performance change
 <br/>
-**Current dhrystone MIPS for gcc JIT** **:** 96.37
+**Current dhrystone MIPS for gcc JIT** **:** 95.65
 <br/>
-**Previous best for gcc JIT** (recorded in commit [4d2d26fb](https://github.com/tum-ei-eda/etiss/commit/4d2d26fb))**:** 108.31, difference  -11.02%
+**Previous best for gcc JIT** (recorded in commit [4d2d26fb](https://github.com/tum-ei-eda/etiss/commit/4d2d26fb))**:** 108.31, difference  -11.68%
 <br/>
 <br/>
-**Status for the llvm Just-In-Time Engine** (for commit [d1bebd34](https://github.com/tum-ei-eda/etiss/commit/d1bebd34))**:**
+**Status for the llvm Just-In-Time Engine** (for commit [40c0b920](https://github.com/tum-ei-eda/etiss/commit/40c0b920))**:**
 Regressed since commit 78716e7f
 <br/>
-**Current dhrystone MIPS for llvm JIT** **:** 22.97
+**Current dhrystone MIPS for llvm JIT** **:** 25.7
 <br/>
-**Previous best for llvm JIT** (recorded in commit [940dbdd7](https://github.com/tum-ei-eda/etiss/commit/940dbdd7))**:** 36.11, difference  -36.39%
+**Previous best for llvm JIT** (recorded in commit [940dbdd7](https://github.com/tum-ei-eda/etiss/commit/940dbdd7))**:** 36.11, difference  -28.84%
 <br/>
 <br/>
-**Status for the tcc Just-In-Time Engine** (for commit [d1bebd34](https://github.com/tum-ei-eda/etiss/commit/d1bebd34))**:**
+**Status for the tcc Just-In-Time Engine** (for commit [40c0b920](https://github.com/tum-ei-eda/etiss/commit/40c0b920))**:**
 🥇 New best performance!
 <br/>
-**Current dhrystone MIPS for tcc JIT** **:** 61.28
+**Current dhrystone MIPS for tcc JIT** **:** 62.38
 <br/>
-**Previous best for tcc JIT** (recorded in commit [d1bebd34](https://github.com/tum-ei-eda/etiss/commit/d1bebd34))**:** 61.28, difference  5.15%
+**Previous best for tcc JIT** (recorded in commit [40c0b920](https://github.com/tum-ei-eda/etiss/commit/40c0b920))**:** 62.38, difference  1.78%
 <br/>
 <br/>
-**Graphical Analysis for the last 13 commits:**
+**Graphical Analysis for the last 14 commits:**
 <br/>
 <br/>
 [[performance_metrics.svg]]
